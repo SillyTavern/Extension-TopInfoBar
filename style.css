@@ -240,3 +240,69 @@ body.movingUI #extensionTopBar {
     opacity: 0.5;
     border-color: transparent;
 }
+
+body #extensionTopBar {
+    box-sizing: border-box;
+    height: auto;
+    min-height: var(--bottomFormBlockSize);
+    align-content: flex-start;
+    align-items: center;
+    padding-block: 6px;
+    row-gap: 6px;
+    transition: opacity 0.5s ease, background-color 0.5s ease;
+}
+
+body #extensionTopBar > .right_menu_button {
+    flex: 0 0 auto;
+    align-self: center;
+}
+
+body #extensionTopBarChatName {
+    min-width: 0;
+    width: auto;
+    flex: 1 1 5em;
+}
+
+body #extensionTopBarSearchInput {
+    min-width: 0;
+    width: auto;
+    flex: 1 1 8em;
+}
+
+body #sheld.top-info-bar-fixed-space {
+    padding-top: var(--top-info-bar-space) !important;
+}
+
+@media screen and (max-width: 1000px) {
+    body #extensionTopBar {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-content: normal;
+        height: auto;
+        min-height: 0;
+        padding: 4px 8px;
+        gap: 8px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: thin;
+        overscroll-behavior: contain;
+        touch-action: pan-x pinch-zoom;
+    }
+
+    body #extensionTopBar > .right_menu_button {
+        margin-block: 0;
+    }
+
+    body #extensionTopBarChatName {
+        flex: 0 0 5em;
+        width: 5em;
+        margin-block: 0;
+    }
+
+    body #extensionTopBarSearchInput {
+        flex: 0 0 7em;
+        width: 7em;
+        max-width: none;
+        margin-block: 0;
+    }
+}
