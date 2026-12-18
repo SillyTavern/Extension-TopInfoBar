@@ -1,0 +1,17 @@
+{
+    "Toggle sidebar": "Afficher ou masquer la barre latérale",
+    "Show connection profiles": "Afficher les profils de connexion",
+    "View chat files": "Voir les fichiers de discussion",
+    "New chat": "Nouvelle discussion",
+    "Rename chat": "Renommer la discussion",
+    "Delete chat": "Supprimer la discussion",
+    "Enter new chat name": "Nouveau nom de la discussion",
+    "No chat selected": "Aucune discussion sélectionnée",
+    "Draggable template not found. Side bar will not be added.": "Modèle déplaçable introuvable. La barre latérale ne sera pas ajoutée.",
+    "Failed to find draggable or close button. Side bar will not be added.": "Élément déplaçable ou bouton de fermeture introuvable. La barre latérale ne sera pas ajoutée.",
+    "Sidebar or toggle button not found": "Barre latérale ou bouton d'affichage introuvable",
+    "Aborting populateSideBar due to process id mismatch": "Remplissage de la barre latérale interrompu : identifiant de processus différent",
+    "Switch connection profile": "Changer de profil de connexion",
+    "Failed to get current API": "Impossible de récupérer l'API actuelle",
+    "Failed to get current model": "Impossible de récupérer le modèle actuel"
+}
